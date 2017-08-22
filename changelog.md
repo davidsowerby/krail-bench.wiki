@@ -2,6 +2,36 @@
 # Change Log for krail-bench
 
 
+# [0.9.0.0.23599ef](https://github.com/davidsowerby/krail-bench/tree/0.9.0.0.23599ef) (2017-07-27)
+
+## Summary
+
+- Applied kaytee-plugin, removed redundant build instructions and files
+- Removed VaadinVersion detection from test, even though it is not removed from TestBench until 4.2.0
+- corrected gitignore
+
+
+## Issues closed
+   None
+
+## Detail
+
+Applied kaytee-plugin, removed redundant build instructions and files
+
+
+---
+
+Removed VaadinVersion detection from test, even though it is not removed from TestBench until 4.2.0
+
+
+---
+
+corrected gitignore
+
+
+---
+---
+
 # [0.8.4](https://github.com/davidsowerby/krail-bench/tree/0.8.4) (2016-02-18)
 
 ## Summary
