@@ -2,6 +2,84 @@
 # Change Log for krail-bench
 
 
+# [0.10.0.0.4a79200](https://github.com/davidsowerby/krail-bench/tree/0.10.0.0.4a79200) (2017-08-22)
+
+## Summary
+
+- Krail to 0.9.10.24
+- Krail to 0.9.10.21
+- Krail to 0.9.10.10
+- Krail to 0.9.10.9
+- Krail to 0.9.10.8
+- Krail to 0.9.10.7
+- Krail to 0.9.10.6
+- Krail to 0.9.10.4
+- Kril to 0.9.10.2
+- Kril to 0.9.10.1
+- Added gradlew files to Git
+
+
+## Issues closed
+   None
+
+## Detail
+
+Krail to 0.9.10.24
+
+
+---
+
+Krail to 0.9.10.21
+
+
+---
+
+Krail to 0.9.10.10
+
+
+---
+
+Krail to 0.9.10.9
+
+
+---
+
+Krail to 0.9.10.8
+
+
+---
+
+Krail to 0.9.10.7
+
+
+---
+
+Krail to 0.9.10.6
+
+
+---
+
+Krail to 0.9.10.4
+
+
+---
+
+Kril to 0.9.10.2
+
+
+---
+
+Kril to 0.9.10.1
+
+
+---
+
+Added gradlew files to Git
+
+
+---
+---
+
 # [0.9.0.0.23599ef](https://github.com/davidsowerby/krail-bench/tree/0.9.0.0.23599ef) (2017-07-27)
 
 ## Summary
