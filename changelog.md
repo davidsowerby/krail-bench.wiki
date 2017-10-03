@@ -2,14 +2,11 @@
 # Change Log for krail-bench
 
 
-# [0.13.0.0-v7compat+1](https://github.com/davidsowerby/krail-bench/tree/) (2017-10-03)
+# [0.12.0.0](https://github.com/davidsowerby/krail-bench/tree/) (2017-10-03)
 
 ## Summary
 
-- Disabled merge to master (not required)
-- Updated Release notes
-- NavPageTreeObject modified - current selection works some of the time
-- updated dependencies to match krail v7compat
+- Disabled mergeToMaster (not required)
 - update kaytee-plugin to 0.18.10.0
 
 
@@ -18,22 +15,7 @@
 
 ## Detail
 
-Disabled merge to master (not required)
-
-
----
-
-Updated Release notes
-
-
----
-
-NavPageTreeObject modified - current selection works some of the time
-
-
----
-
-updated dependencies to match krail v7compat
+Disabled mergeToMaster (not required)
 
 
 ---
