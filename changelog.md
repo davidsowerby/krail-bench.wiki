@@ -2,7 +2,49 @@
 # Change Log for krail-bench
 
 
-# [0.11.0.0](https://github.com/davidsowerby/krail-bench/tree/develop) (2017-09-12)
+# [0.13.0.0-v7compat+1](https://github.com/davidsowerby/krail-bench/tree/) (2017-10-03)
+
+## Summary
+
+- Disabled merge to master (not required)
+- Updated Release notes
+- NavPageTreeObject modified - current selection works some of the time
+- updated dependencies to match krail v7compat
+- update kaytee-plugin to 0.18.10.0
+
+
+## Issues closed
+   None
+
+## Detail
+
+Disabled merge to master (not required)
+
+
+---
+
+Updated Release notes
+
+
+---
+
+NavPageTreeObject modified - current selection works some of the time
+
+
+---
+
+updated dependencies to match krail v7compat
+
+
+---
+
+update kaytee-plugin to 0.18.10.0
+
+
+---
+---
+
+# [0.11.0.0](https://github.com/davidsowerby/krail-bench/tree/0.11.0.0) (2017-09-12)
 
 ## Summary
 
@@ -372,46 +414,6 @@ Updated version information
 
 Added "waitForUrl()" so arbitrary pause() statements can be removed.
 Added loop to login, in case login form is a bit slow to come up
-
-
----
----
-
-# [0.7.16](https://github.com/davidsowerby/krail-bench/tree/0.7.16) (2015-06-02)
-
-## Summary
-
-- Released at version 0.7.16
-- Release notes and version.properties generated
-- Version info updated
-- Simplified login with alternative credentials
-- Tests modified for [292](https://github.com/davidsowerby/krail/issues/292)
-
-
-## Issues closed
-   None
-
-## Detail
-
-Released at version 0.7.16
-
----
-
-Release notes and version.properties generated
-
----
-
-Version info updated
-
-
----
-
-Simplified login with alternative credentials
-
-
----
-
-Tests modified for [292](https://github.com/davidsowerby/krail/issues/292)
 
 
 ---
